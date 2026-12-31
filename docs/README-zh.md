@@ -20,7 +20,7 @@
 - **轻量级 CPU 镜像：** 基于 Debian Trixie（slim），镜像大小约为 80 MB。
 - **自动构建：** 通过 [GitHub Actions](https://github.com/hwdsl2/infercrate/actions) 自动构建和发布
 
-也可作为 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md) 的一部分使用，一条命令即可部署完整的自托管 AI 技术栈。
+**另提供：** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate/blob/main/docs/README-zh.md)（模型请求路由）、[EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-zh.md)（文本向量化）和 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)（语义搜索与问答）。
 
 > 📘 **The Self-Hosted AI Builder’s Guide** 介绍如何配置此服务，并将其与其他自托管 AI 工具集成。 **电子书现价 $0.99**（[Kindle](https://books2read.com/aiguide?store=amazon)、[Google Play](https://books2read.com/aiguide?store=google)） · [平装书](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 

@@ -20,7 +20,7 @@
 - **Лёгкий образ для CPU:** на базе Debian Trixie (slim); размер образа около 80 МБ.
 - **Автоматическая сборка:** образы автоматически собираются и публикуются через [GitHub Actions](https://github.com/hwdsl2/infercrate/actions).
 
-Также доступен в составе [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md), который развёртывает полный AI-стек на собственном сервере одной командой.
+**Также доступно:** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate/blob/main/docs/README-ru.md) для маршрутизации запросов к моделям, [EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-ru.md) для векторизации текста и [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для семантического поиска и ответов на вопросы.
 
 > 📘 **The Self-Hosted AI Builder’s Guide** показывает, как настроить этот сервис и подключить его к другим инструментам ИИ в собственной инфраструктуре. **Электронная книга сейчас за $0.99** ([Kindle](https://books2read.com/aiguide?store=amazon) и [Google Play](https://books2read.com/aiguide?store=google)) · [Книга в мягкой обложке](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 

@@ -20,7 +20,7 @@ Run local language models on your own hardware with InferCrate. Powered by [Olla
 - **Lightweight CPU image:** based on Debian Trixie (slim); approximately 80 MB.
 - **Automated builds:** images are automatically built and published through [GitHub Actions](https://github.com/hwdsl2/infercrate/actions).
 
-Also available as part of the [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack), which deploys a complete self-hosted AI stack with a single command.
+**Also available:** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate) for model routing, [EmbedCrate](https://github.com/hwdsl2/embedcrate) for text embeddings, and [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for semantic search and Q&A.
 
 > 📘 **The Self-Hosted AI Builder’s Guide** shows how to configure this service and connect it to other self-hosted AI tools. **Ebook now $0.99** on [Kindle](https://books2read.com/aiguide?store=amazon) and [Google Play](https://books2read.com/aiguide?store=google) · [Paperback](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 
