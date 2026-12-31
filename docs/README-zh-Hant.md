@@ -8,8 +8,6 @@
 
 使用 InferCrate 在自己的硬體上執行本地語言模型。由 [Ollama](https://github.com/ollama/ollama) 驅動，提供原生 Ollama API 和相容於 OpenAI 的 `/v1` API 子集，支援 API 金鑰驗證、模型管理，以及 CPU 或 NVIDIA GPU 部署。
 
-> 本專案原名為 `docker-ollama`，由 [hwdsl2](https://github.com/hwdsl2) 維護。Docker 映像名稱仍為 `hwdsl2/ollama-server`。
-
 **功能特色：**
 
 - **相容 OpenAI 的 API：** 提供適用於相容的 OpenAI SDK 與應用程式的 `/v1` API 子集，同時支援原生 Ollama API。
@@ -453,7 +451,7 @@ docker rm -f ollama
 
 ## 與其他 AI 服務搭配使用
 
-Ollama 可作為更廣泛的自託管 AI 設定中的本機 LLM 服務。
+InferCrate 可作為更廣泛的自託管 AI 設定中的本機 LLM 服務。
 
 如需完整和輕量級 Docker Compose 技術堆疊、手動 `docker run` 範例，以及結合 SpeakCrate、EmbedCrate、GatewayCrate、InferCrate、ParseCrate 和 UplinkCrate 的語音/RAG/MCP 流水線範例，請參閱 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh-Hant.md)。
 
@@ -463,10 +461,10 @@ Ollama 可作為更廣泛的自託管 AI 設定中的本機 LLM 服務。
 - **文件與檢索：** [ParseCrate](https://github.com/hwdsl2/parsecrate/blob/main/docs/README-zh-Hant.md)、[EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-zh-Hant.md)
 - **模型與閘道：** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate/blob/main/docs/README-zh-Hant.md)、[UplinkCrate](https://github.com/hwdsl2/uplinkcrate/blob/main/docs/README-zh-Hant.md)
 
-**將 Ollama 連接到 LiteLLM：**
+**將 InferCrate 連接到 GatewayCrate：**
 
 ```bash
-# 在 docker-litellm 中，將 Ollama 新增為模型提供商：
+# 在 GatewayCrate 中，將 Ollama 新增為模型提供商：
 docker exec litellm litellm_manage \
   --addmodel ollama/llama3.2:3b \
   --base-url http://ollama:11434

@@ -8,8 +8,6 @@
 
 使用 InferCrate 在自己的硬件上运行本地语言模型。由 [Ollama](https://github.com/ollama/ollama) 驱动，提供原生 Ollama API 和 OpenAI 兼容的 `/v1` API 子集，支持 API 密钥身份验证、模型管理，以及 CPU 或 NVIDIA GPU 部署。
 
-> 本项目原名为 `docker-ollama`，由 [hwdsl2](https://github.com/hwdsl2) 维护。Docker 镜像名称仍为 `hwdsl2/ollama-server`。
-
 **功能特性：**
 
 - **兼容 OpenAI 的 API：** 提供适用于兼容的 OpenAI SDK 和应用的 `/v1` API 子集，同时支持原生 Ollama API。
@@ -453,7 +451,7 @@ docker rm -f ollama
 
 ## 与其他 AI 服务配合使用
 
-Ollama 可作为更广泛的自托管 AI 设置中的本地 LLM 服务。
+InferCrate 可作为更广泛的自托管 AI 设置中的本地 LLM 服务。
 
 如需完整和轻量级 Docker Compose 技术栈、手动 `docker run` 示例，以及结合 SpeakCrate、EmbedCrate、GatewayCrate、InferCrate、ParseCrate 和 UplinkCrate 的语音/RAG/MCP 流水线示例，请参阅 [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-zh.md)。
 
@@ -463,10 +461,10 @@ Ollama 可作为更广泛的自托管 AI 设置中的本地 LLM 服务。
 - **文档与检索：** [ParseCrate](https://github.com/hwdsl2/parsecrate/blob/main/docs/README-zh.md)、[EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-zh.md)
 - **模型与网关：** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate/blob/main/docs/README-zh.md)、[UplinkCrate](https://github.com/hwdsl2/uplinkcrate/blob/main/docs/README-zh.md)
 
-**将 Ollama 连接到 LiteLLM：**
+**将 InferCrate 连接到 GatewayCrate：**
 
 ```bash
-# 在 docker-litellm 中，将 Ollama 添加为模型提供商：
+# 在 GatewayCrate 中，将 Ollama 添加为模型提供商：
 docker exec litellm litellm_manage \
   --addmodel ollama/llama3.2:3b \
   --base-url http://ollama:11434

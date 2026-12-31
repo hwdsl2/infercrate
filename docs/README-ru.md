@@ -8,8 +8,6 @@
 
 Запускайте локальные языковые модели на своём оборудовании с InferCrate. Сервер работает на базе [Ollama](https://github.com/ollama/ollama) и предоставляет нативный API Ollama и совместимое с OpenAI подмножество API `/v1`, с аутентификацией по API-ключу, управлением моделями и развёртыванием на CPU или GPU NVIDIA.
 
-> Ранее проект назывался `docker-ollama`. Его поддерживает [hwdsl2](https://github.com/hwdsl2). Имя Docker-образа остаётся прежним: `hwdsl2/ollama-server`.
-
 **Возможности:**
 
 - **Совместимый с OpenAI API:** подмножество API `/v1` для совместимых OpenAI SDK и приложений, а также собственный API Ollama.
@@ -453,7 +451,7 @@ docker rm -f ollama
 
 ## Использование с другими AI-сервисами
 
-Ollama можно использовать как локальную службу LLM в более широком self-hosted AI-стеке.
+InferCrate можно использовать как локальную службу LLM в более широком self-hosted AI-стеке.
 
 Готовые полные и облегчённые стеки Docker Compose, примеры ручного запуска через `docker run`, а также примеры голосовых, RAG- и MCP-конвейеров с SpeakCrate, EmbedCrate, GatewayCrate, InferCrate, ParseCrate и UplinkCrate см. в [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md).
 
@@ -463,10 +461,10 @@ Ollama можно использовать как локальную служб�
 - **Документы и поиск:** [ParseCrate](https://github.com/hwdsl2/parsecrate/blob/main/docs/README-ru.md), [EmbedCrate](https://github.com/hwdsl2/embedcrate/blob/main/docs/README-ru.md)
 - **Модели и шлюзы:** [GatewayCrate](https://github.com/hwdsl2/gatewaycrate/blob/main/docs/README-ru.md), [UplinkCrate](https://github.com/hwdsl2/uplinkcrate/blob/main/docs/README-ru.md)
 
-**Подключите Ollama к LiteLLM:**
+**Подключите InferCrate к GatewayCrate:**
 
 ```bash
-# В docker-litellm добавьте Ollama как провайдера моделей:
+# В GatewayCrate добавьте Ollama как провайдера моделей:
 docker exec litellm litellm_manage \
   --addmodel ollama/llama3.2:3b \
   --base-url http://ollama:11434
